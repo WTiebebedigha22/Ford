@@ -1,109 +1,43 @@
-# Ford-site-Replica
+# Ford Website Replica
 
-A visually accurate and responsive replica of the [Ford official website](https://www.ford.com/), built using HTML, CSS, and JavaScript. This project aims to replicate the user interface and experience of Ford.com as closely as possible using only front-end technologies.
+A responsive, front-end recreation of selected elements of the Ford website, built with HTML, CSS and vanilla JavaScript.
 
----
+## About
 
-## Table of Contents
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
-## Introduction
-
-This project is a static front-end clone of the Ford.com homepage. It was created for educational purposes to demonstrate HTML layout design, CSS styling, and JavaScript interactivity by mimicking a real-world, modern automotive website.
-
----
+This project was created for learning and interface-practice purposes. It is an independent, non-commercial frontend replica and is not affiliated with or endorsed by Ford Motor Company.
 
 ## Features
 
-- Fully responsive layout for various devices
-- Navigation bar with dropdowns and hover effects
-- Hero banner with promotional content
-- Car model showcases and category highlights
-- Footer with social links and legal disclaimers
+- Responsive page layout
+- Navigation and interactive menu elements
+- Promotional hero and vehicle showcase sections
+- Footer and supporting page content
 
----
+The exact pages and interactions available are determined by the current source code.
 
-## Technologies Used
+## Run locally
 
-- **HTML5** – Semantic markup for structuring content
-- **CSS3** – Custom styling with Flexbox, Grid, and media queries
-- **JavaScript (Vanilla)** – DOM manipulation and UI interactivity
+No package installation or build step is required for the static version.
 
----
-
-## Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/your-username/ford-clone.git
-   ```
-
-2. Navigate into the project directory:
-
-   ```bash
-   cd ford-clone
-   ```
-
-3. Open `index.html` in your preferred browser.
-
----
-
-## Usage
-
-Simply open the `index.html` file in any modern browser to view the site locally. This project does not require a server or build process.
-
----
-
-## Project Structure
-
-```
-ford-clone/
-├── index.html
-├── css/
-│   └── styles.css
-├── js/
-│   └── script.js
-└── assets/
-    ├── images/
-    └── icons/
+```bash
+git clone https://github.com/WTiebebedigha22/Ford.git
+cd Ford
 ```
 
----
+Open the main `index.html` file in a modern browser. Alternatively, serve the folder with a local static server.
 
-## Screenshots
+## Technologies
 
-> *Add screenshots here to showcase the homepage, responsiveness, and features.*
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
----
+## Development notes
 
-## Contributing
+- Use original or properly licensed images and brand assets.
+- Keep layouts responsive and navigation keyboard accessible.
+- Do not publish the project as an official Ford website.
 
-Pull requests are welcome! If you'd like to contribute:
+## Disclaimer
 
-1. Fork the repo
-2. Create a new branch (`git checkout -b feature-name`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature-name`)
-5. Create a new Pull Request
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-> **Disclaimer**: This project is for educational and demonstrational purposes only. It is not affiliated with or endorsed by Ford Motor Company.
+Ford names, logos, vehicle names and related trademarks belong to their respective owners. This repository is an independent educational project.
